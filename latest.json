@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/egelim/devriye-takip-updates/releases/download/v1.2/DevriyeTakip-v1.2.apk",
-  "sha256": "b9d852954a8d6ae95059e6293675670099bec3c2276783e63299144445dff149",
-  "notes": "Bu sürüm onay koduyla açılır. Güncelledikten sonra ekrandaki cihaz kodunu yöneticiye gönder. Hatırlatma, izin hakkı ve bayram tarihleri düzeltildi, paylaşma eklendi."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/egelim/devriye-takip-updates/releases/download/v1.3/DevriyeTakip-v1.3.apk",
+  "sha256": "e66aef138cfe17c96b6ef0e8fc173e6297de29cea0710c7e03b6868f8595b250",
+  "notes": "Onay artık tek dokunuşla: \"Onay iste\"ye dokun, yönetici onaylayınca \"Uygulamayı aç\"a bas. Onaylı telefonlar yeniden onay istemez."
 }
